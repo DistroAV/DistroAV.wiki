@@ -1,10 +1,6 @@
-Network Audio/Video in OBS-Studio using NDI technology
+The obs-ndi plugin brings the NDI Technology into OBS. 
 
-## Discord
-[![Discord Shield](https://discordapp.com/api/guilds/1082173788101279746/widget.png?style=banner3)](https://discord.gg/ZuTxbUK3ug)  
-(English Speaking)
-
-[Donations](https://opencollective.com/obs-ndi)
+NDI is a Network Audio/Video Protocol allowing high quality, low latency and multi track audio local streaming.
 
 ## Main Features
 - **NDI Source** : receive NDI video and audio in OBS
@@ -13,3 +9,5 @@ Network Audio/Video in OBS-Studio using NDI technology
 
 ***
 Thank you to all the contributors of this project for their support big or small along the years.
+
+[Donations](https://opencollective.com/obs-ndi)
