@@ -1,3 +1,6 @@
+
+`OBS-NDI` was renamed to `DistroAV` ~2024/06 per [obsproject.com](https://obsproject.com)'s request to drop `OBS` from our name.
+
 # Migrate From `OBS-NDI` to `DistroAV`
 
 The only step required to migrate from `OBS-NDI` to `DistroAV` is to [make sure that `OBS-NDI` is uninstalled](#uninstall-obs-ndi).
