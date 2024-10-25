@@ -26,7 +26,7 @@ The only steps required to migrate from `OBS-NDI` to `DistroAV` are:
 
 ### Linux
 
-**Debian**
+#### Debian
 Remove the plugin
 ```
 sudo rm /usr/lib/x86_64-linux-gnu/obs-plugins/obs-ndi.so
@@ -38,8 +38,8 @@ sudo rm /usr/local/lib/obs-plugins/obs-ndi.so
 sudo rm /usr/local/share/obs/obs-plugins/obs-ndi
 ```
 
-**Flatpak**
-_This is a _[work in progress](https://github.com/DistroAV/DistroAV/issues/724#issuecomment-1817782905))_
+#### Flatpak
+This is still a [work in progress](https://github.com/DistroAV/DistroAV/issues/724#issuecomment-1817782905)
 
 ## FAQ
 
