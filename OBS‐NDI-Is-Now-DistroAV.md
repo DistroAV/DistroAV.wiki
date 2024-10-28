@@ -7,7 +7,8 @@ The only steps required to migrate from `OBS-NDI` to `DistroAV` are:
 1. [Install DistroAV](https://github.com/DistroAV/DistroAV/wiki/1.-Installation#install-distroav-formerly-obs-ndi)
 2. [Make sure that `OBS-NDI` is uninstalled](#uninstall-obs-ndi)
 
-**`DistroAV` uses the same settings as `OBS-NDI`, so no settings need to be migrated.**
+**`DistroAV` uses the same settings as `OBS-NDI`, no special migration required.**
+Note: [Only one parameter ](https://github.com/DistroAV/DistroAV/pull/1074#issuecomment-2388673110) is not migrated.
 
 ## Uninstall `OBS-NDI`
 
