@@ -25,6 +25,10 @@ Note: [Only one parameter ](https://github.com/DistroAV/DistroAV/pull/1074#issue
 3. Browse to `~/Library/Application Support/obs-studio/plugins/`
 4. Delete `~/Library/Application Support/obs-studio/plugins/obs-ndi.plugin`
 
+Repeat Step 3 & 4 to delete :
+`/Library/Application Support/obs-studio/plugins/obs-ndi.plugin`
+
+
 ### Linux
 
 #### Debian
