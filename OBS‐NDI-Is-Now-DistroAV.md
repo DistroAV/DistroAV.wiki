@@ -28,6 +28,9 @@ Note: [Only one parameter ](https://github.com/DistroAV/DistroAV/pull/1074#issue
 Repeat Step 3 & 4 to delete :
 `/Library/Application Support/obs-studio/plugins/obs-ndi.plugin`
 
+You can also run this in the Terminal
+`rm -rv  ~/Library/Application\ Support/obs-studio/plugins/obs-ndi.plugin ~/Library/Application\ Support/obs-studio/plugins/obs-ndi.dSYM /Library/Application\ Support/obs-studio/plugins/obs-ndi.plugin /Library/Application\ Support/obs-studio/plugins/obs-ndi.dSYM`
+
 
 ### Linux
 
