@@ -26,11 +26,15 @@ Note: [Only one parameter ](https://github.com/DistroAV/DistroAV/pull/1074#issue
 4. Delete `~/Library/Application Support/obs-studio/plugins/obs-ndi.plugin`
 
 Repeat Step 3 & 4 to delete :
-`/Library/Application Support/obs-studio/plugins/obs-ndi.plugin`
+```
+/Library/Application Support/obs-studio/plugins/obs-ndi.plugin
+```
 NB: This is because the Brew installer does not install in the correct location
 
 You can also run this in the Terminal
-`rm -rv  ~/Library/Application\ Support/obs-studio/plugins/obs-ndi.plugin ~/Library/Application\ Support/obs-studio/plugins/obs-ndi.dSYM /Library/Application\ Support/obs-studio/plugins/obs-ndi.plugin /Library/Application\ Support/obs-studio/plugins/obs-ndi.dSYM`
+```
+rm -rv  ~/Library/Application\ Support/obs-studio/plugins/obs-ndi.plugin ~/Library/Application\ Support/obs-studio/plugins/obs-ndi.dSYM /Library/Application\ Support/obs-studio/plugins/obs-ndi.plugin /Library/Application\ Support/obs-studio/plugins/obs-ndi.dSYM
+```
 
 
 ### Linux
