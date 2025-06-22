@@ -48,6 +48,25 @@ Options
 <img width="251" alt="Screenshot 2025-06-19 at 7 14 38 PM" src="https://github.com/user-attachments/assets/60120c8f-e636-43ec-a9be-9aa4cb657f88" />
 <img width="251" alt="Screenshot 2025-06-19 at 7 14 41 PM" src="https://github.com/user-attachments/assets/769ba91f-eb2c-490b-997b-5787127f530a" />
 
+### Transparent Output / Alpha transparency
+
+Alpha tranparency works and has been tested with the following settings:
+
+`Colour Format: Nv12`
+
+`Colour Space: Rec. 709`
+
+`Colour Range: Full`
+
+On the NDI source you must choose the latency mode: Normal (safe)
+
+![Alpha TransparencyPNG](https://github.com/user-attachments/assets/bd72a8a2-bd1c-4993-be95-78de609cc9cc)
+
+
+
+
+
+
 ## NDI Audio Output
 (OBS Source Filter)
 
@@ -58,4 +77,3 @@ Options
 ## Fix Alpha Blending filter
 (OBS Source Filter)
 <img width="251" alt="Screenshot 2025-06-19 at 7 14 41 PM" src="https://github.com/user-attachments/assets/4694d417-3ace-4f69-bc08-cb6353b4f30b" />
-
