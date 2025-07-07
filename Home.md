@@ -10,7 +10,7 @@ Main Features
 ***
 Thank you to all the contributors of this project for their support big or small along the years.
 
-[Donations](https://opencollective.com/obs-ndi)
+[Donations](https://opencollective.com/distroav)
 
 # DistroAV Features
 _This is a WIP_
