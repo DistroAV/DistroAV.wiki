@@ -19,17 +19,19 @@ _This is a WIP_
 <img width="832" alt="DistroAV-NDI-Source" src="https://github.com/user-attachments/assets/fe8a3942-b4bf-42b5-84e6-e9971be95216" />
 
 Options
-<img width="581" alt="Screenshot 2025-06-19 at 7 02 39 PM" src="https://github.com/user-attachments/assets/09df430f-4df7-4ae8-82fc-39618990d21d" />
-
-<img width="584" alt="Screenshot 2025-06-19 at 7 02 45 PM" src="https://github.com/user-attachments/assets/1fefbc03-8bf7-4ce7-86c2-f2da5be41d7a" />
-
-<img width="584" alt="Screenshot 2025-06-19 at 7 02 49 PM" src="https://github.com/user-attachments/assets/fad8e1b2-9866-42be-998f-19b32f9eaae1" />
-
-<img width="584" alt="Screenshot 2025-06-19 at 7 02 53 PM" src="https://github.com/user-attachments/assets/a374b784-d9c0-4a04-8a2c-d820be1aea02" />
-
-<img width="584" alt="Screenshot 2025-06-19 at 7 02 57 PM" src="https://github.com/user-attachments/assets/b2ba9643-f0d3-4149-8b6e-d3f833ec7069" />
-
-<img width="584" alt="Screenshot 2025-06-19 at 7 03 00 PM" src="https://github.com/user-attachments/assets/2fe14942-d16c-4b54-a46e-c511c4fcf1d6" />
+* Source<br>
+<img width="581" alt="Screenshot 2025-06-19 at 7 02 39 PM" src="https://github.com/user-attachments/assets/09df430f-4df7-4ae8-82fc-39618990d21d" /><br>
+* Behavior<br>
+<img width="584" alt="Screenshot 2025-06-19 at 7 02 45 PM" src="https://github.com/user-attachments/assets/1fefbc03-8bf7-4ce7-86c2-f2da5be41d7a" /><br>
+* Bandwidth<br>
+<img width="584" alt="Screenshot 2025-06-19 at 7 02 49 PM" src="https://github.com/user-attachments/assets/fad8e1b2-9866-42be-998f-19b32f9eaae1" /><br>
+* Audio/Video Sync<br>
+<img width="584" alt="Screenshot 2025-06-19 at 7 02 53 PM" src="https://github.com/user-attachments/assets/a374b784-d9c0-4a04-8a2c-d820be1aea02" /><br>
+* YUV Range<br>
+Set this if you know the color range for the YUV to be Limited (SDR) or Full (HDR). Choosing the wrong one will make the image look washed out.<br>
+<img width="584" alt="Screenshot 2025-06-19 at 7 02 57 PM" src="https://github.com/user-attachments/assets/b2ba9643-f0d3-4149-8b6e-d3f833ec7069" /><br>
+* YUV Color Space<br>
+<img width="584" alt="Screenshot 2025-06-19 at 7 03 00 PM" src="https://github.com/user-attachments/assets/2fe14942-d16c-4b54-a46e-c511c4fcf1d6" /><br>
 
 ## NDI Output
 (OBS Program & Preview)
