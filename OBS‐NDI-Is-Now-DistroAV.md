@@ -1,5 +1,5 @@
 
-`OBS-NDI` was renamed to `DistroAV` ~2024/06 per [obsproject.com](https://obsproject.com)'s request to drop `OBS` from our name.
+`OBS-NDI` was renamed to `DistroAV` ~2024/06 per [obsproject.com](https://obsproject.com?utm_source=DistroAV&utm_medium=links&utm_campaign=DistroAV-Wiki)'s request to drop `OBS` from our name.
 
 Since DistroAV 6.1.1, on Windows & MacOS, most of the installer and package managers support the auto-removal of OBS-NDI.
 
@@ -60,7 +60,7 @@ This is still a [work in progress](https://github.com/DistroAV/DistroAV/issues/7
 
 ### Why was `OBS-NDI` renamed to `DistroAV`?
 
-`OBS-NDI` was renamed to `DistroAV` ~2024/06 per [obsproject.com](https://obsproject.com)'s request to drop `OBS` from our name.
+`OBS-NDI` was renamed to `DistroAV` ~2024/06 per [obsproject.com](https://obsproject.com?utm_source=DistroAV&utm_medium=links&utm_campaign=DistroAV-Wiki)'s request to drop `OBS` from our name.
 
 ### Why do I have to uninstall OBS-NDI?
 
