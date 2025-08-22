@@ -10,7 +10,7 @@ Main Features
 ***
 Thank you to all the contributors of this project for their support big or small along the years.
 
-[Donations](https://opencollective.com/distroav)
+[Donations](https://opencollective.com/distroav?utm_source=DistroAV&utm_medium=links&utm_campaign=DistroAV-Wiki)
 
 # DistroAV Features
 _This is a WIP_
