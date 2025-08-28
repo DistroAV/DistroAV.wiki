@@ -50,6 +50,8 @@ Set this if you know the color range for the YUV to be Limited (SDR) or Full (HD
 <img width="251" alt="Screenshot 2025-06-19 at 7 14 38 PM" src="https://github.com/user-attachments/assets/60120c8f-e636-43ec-a9be-9aa4cb657f88" />
 <img width="251" alt="Screenshot 2025-06-19 at 7 14 41 PM" src="https://github.com/user-attachments/assets/769ba91f-eb2c-490b-997b-5787127f530a" />
 
+<img width="973" alt="DistroAV-NDI-Filters-Feature-Window" src="https://github.com/user-attachments/assets/6952da7a-a621-4b42-b737-857de83f5615" />
+
 ### Transparent Output / Alpha transparency
 
 Alpha tranparency works and has been tested with the following settings:
