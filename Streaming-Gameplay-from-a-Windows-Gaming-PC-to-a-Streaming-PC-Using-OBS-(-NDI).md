@@ -37,7 +37,7 @@ Both machines must be on the same **wired Ethernet network** for best performanc
 
 - [OBS Studio](https://obsproject.com/download)
 - [**DistroAV** (NDI plugin for OBS)](https://github.com/DistroAV/DistroAV/releases/latest)
-- [**NDI Tools**](https://ndi.video/tools/download)
+- [**NDI Tools**](https://ndi.video/tools/?utm_source=DistroAV&utm_medium=links&utm_campaign=DistroAV-Wiki)
 
 > ⚠️ Make sure OBS is closed while installing plugins.
 
