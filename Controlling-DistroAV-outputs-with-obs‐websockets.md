@@ -1,4 +1,4 @@
-# Controlling DistroAV Outputs with obs-websocket
+# Controlling DistroAV Outputs with obs-websockets
 
 DistroAV registers its NDI® outputs with OBS, so you can read, change, start and stop them remotely through [obs-websocket](https://github.com/obsproject/obs-websocket) (built into OBS 28 and later).
 
