@@ -16,9 +16,6 @@ DistroAV registers its NDI® outputs with OBS, so you can read, change, start an
 Both outputs are always created when OBS starts, **including when they are disabled**. You can query and change their settings while they are stopped, and then start them remotely.
 
 ---
-[obs_output_settings_modify_getoutputstatus.html](https://github.com/user-attachments/files/32966949/obs_output_settings_modify_getoutputstatus.html)
-
-
 ## Supported output settings
 
 | Key | Type | Default | Description |
