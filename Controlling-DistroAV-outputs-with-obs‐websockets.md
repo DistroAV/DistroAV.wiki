@@ -16,6 +16,8 @@ DistroAV registers its NDI® outputs with OBS, so you can read, change, start an
 Both outputs are always created when OBS starts, **including when they are disabled**. You can query and change their settings while they are stopped, and then start them remotely.
 
 ---
+[obs_output_settings_modify_getoutputstatus.html](https://github.com/user-attachments/files/32966949/obs_output_settings_modify_getoutputstatus.html)
+
 
 ## Supported output settings
 
@@ -181,3 +183,5 @@ print(cl.send('GetOutputStatus', {'outputName': 'NDI Preview Output'}, raw=True)
 - **`StartOutput` fails or returns but nothing is sent:** check that `ndi_name` is not empty. Also check the OBS log for DistroAV warnings (for example `WARN-426`: the video format is not supported).
 - **Settings revert after an OBS restart:** make sure you are on a DistroAV version that saves output settings changed over obs-websocket. Older versions applied the change only for the current session.
 - **Authentication:** if obs-websocket authentication is enabled (**Tools → WebSocket Server Settings**), your client must answer the `Hello` challenge. Client libraries handle this for you.
+- **Test HTML File:** [obs_output_settings_modify_getoutputstatus.html](https://github.com/user-attachments/files/32966949/obs_output_settings_modify_getoutputstatus.html)
+
