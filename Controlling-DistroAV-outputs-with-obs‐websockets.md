@@ -182,3 +182,4 @@ print(cl.send('GetOutputStatus', {'outputName': 'NDI Preview Output'}, raw=True)
 - **Authentication:** if obs-websocket authentication is enabled (**Tools → WebSocket Server Settings**), your client must answer the `Hello` challenge. Client libraries handle this for you.
 - **Test HTML File:** [obs_output_settings_modify_getoutputstatus.html](https://github.com/user-attachments/files/32966949/obs_output_settings_modify_getoutputstatus.html)
 
+Documentation written by Claude. Verified by humans.
