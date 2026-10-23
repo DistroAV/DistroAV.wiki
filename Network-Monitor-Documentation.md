@@ -107,6 +107,6 @@ Click a column header to sort, drag headers to reorder, and right-click the head
 - **FPS Deficit % rising with Jitter Ratio also high** → frames are both late on average and unevenly spaced — usually a resource contention issue (CPU, GPU, or network) rather than a single clean bottleneck.
 - **Recvrs correct but Disc? is No and flapping** → the stream itself is healthy; the problem is discovery (mDNS/firewall), not delivery.
 
-
+Documentation written by Claude. Verified by humans.
 
 
