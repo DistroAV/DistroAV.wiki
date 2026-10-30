@@ -12,6 +12,15 @@ The only steps required to migrate from `OBS-NDI` to `DistroAV` are:
 **`DistroAV` uses the same settings as `OBS-NDI`, no special migration required.**
 Note: [Only one parameter ](https://github.com/DistroAV/DistroAV/pull/1074#issuecomment-2388673110) is not migrated.
 
+
+## I use Chocolatey how will this work ?
+
+As of October 30, 2026 the `obs-ndi` package is deprecated and all install/update of obs-ndi are migrated automatically to the `distroav` package.
+
+Whenever you see `obs-ndi` version 6.0.1, you can safely remove it with `choco uninstall obs-ndi`.
+Any future updates are exclusively available through the DistroAV package via `choco install distroav`.
+
+
 ## Uninstall `OBS-NDI`
 
 ### Windows
